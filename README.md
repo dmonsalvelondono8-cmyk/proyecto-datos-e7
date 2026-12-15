@@ -40,13 +40,18 @@ Ministerio de Defensa Nacional - MinDefensa, Bogotá D.C. : Los datos abarcan de
 
 Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC, Bogotá D.C. : Los datos abarcan desde el 7 de abril de 2019 hasta el 11 de noviembre de 2026. Esta fuente se utilizará como información complementaria.
 
-### 6. Cuatro indicadores
+### 6. Indicadores
 > Nombre de cada indicador y, si ya puedes, cómo se calcula (qué se divide entre qué).
 
-1. Los cinco delitos informáticos más frecuentes en Medellín.
-2. Cantidad de casos por mes y tipo de delito en Medellín.
-3. Departamentos con mayor cantidad de delitos informáticos en Colombia.
-4. Cantidad de delitos informáticos por año en Medellín.
+| Indicador | Valor | Fórmula | Población | Periodo | Comprobado con |
+|---|---|---|---|---|---|
+| Departamentos con más delitos | 168.048 casos | Mayor suma de cantidad por departamento | Colombia | 2006-2026 | SQL (SUM) |
+| Top 5 delitos informáticos | 20.513 casos | Mayor suma de cantidad por delito | Medellín | 2009-2026 | SQL (SUM) |
+| Top 5 delitos informáticos en Colombia | 271.929 casos | Mayor suma de cantidad entre los cinco delitos con más casos | Colombia | 2006-2026 | SQL (SUM) |
+| Evolución anual de delitos informáticos en Medellín | 42.665 casos | Suma de cantidad agrupada por año | Medellín | 2009-2026 ||
+| Casos mensuales de delitos informáticos en Medellín | 42.665 casos | Suma de cantidad agrupada por año y mes | Medellín | 2009-2026 ||
+| Casos mensuales por tipo de delito en Medellín | 416 casos | Mayor cantidad mensual por tipo de delito | Medellín | 2009-2026 ||
+
 
 ### 7. Fuera de alcance
 > Lo que este proyecto NO va a responder.
