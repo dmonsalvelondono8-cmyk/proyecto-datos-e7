@@ -5,8 +5,10 @@ Una línea por decisión: qué decidimos y por qué. Lo más reciente arriba.
 ## Decisiones
 
 - AAAA-MM-DD · Decisión · Por qué
+
+2026-12-10 - Decidimos reemplazar algunos de los indicadores anteriores del proyecto e incorporamos nuevos para ampliar y mejorar el análisis de los datos.
   
-2026-11-24 - Hoy nos pusimos de acuerdo sobre las consultas SQL que vamos a realizar con nuestra base de datos. Revisamos qué información queremos obtener y elegimos las consultas que nos pueden ayudar a       responder la pregunta de nuestro proyecto.
+2026-11-24 - Hoy nos pusimos de acuerdo sobre las consultas SQL que vamos a realizar con nuestra base de datos. Revisamos qué información queremos obtener y elegimos las consultas que nos pueden ayudar a responder la pregunta de nuestro proyecto.
 
 2026-11-19 - Segun el analisis que se ha realizado en la base de datos se ha identificado que podemos sacar informacion importante para el correcto analisis y promulgacion de las buenas practicas de seguridad
   
@@ -29,3 +31,4 @@ Una línea por decisión: qué decidimos y por qué. Lo más reciente arriba.
 - le solicitamos ayuda en la conformacion de la estructura para realizar las consultas, aceptamos de como se forma la estructura y verificamos contrastando con la informacion de platzi.
 - Le pedimos ayuda para cargar de manera local una base de datos.
 - Utilizamos la IA como apoyo para revisar y corregir el código de limpieza, comprender las funciones y completar el registro de las comprobaciones en la bitácora.
+- Utilizamos la IA para apoyar la revision y complementacion de algunos indicadores. Se adaptó el código y se verificaron los resultados.
